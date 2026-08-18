@@ -5,7 +5,6 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
-BUNDLED_JAVA="$HOME/Documents/GIT/geodata photon/jdk/jdk-21.0.8+9/Contents/Home"
 BREW_PREFIX="${HOMEBREW_PREFIX:-$HOME/homebrew}"
 
 if [[ -x "$BREW_PREFIX/bin/mvn" ]]; then
@@ -23,10 +22,7 @@ if command -v /usr/libexec/java_home >/dev/null 2>&1; then
 fi
 
 if ! java -version >/dev/null 2>&1; then
-  if [[ -x "$BUNDLED_JAVA/bin/java" ]]; then
-    export JAVA_HOME="$BUNDLED_JAVA"
-    export PATH="$JAVA_HOME/bin:$PATH"
-  elif [[ -x "$BREW_PREFIX/opt/openjdk@21/bin/java" ]]; then
+  if [[ -x "$BREW_PREFIX/opt/openjdk@21/bin/java" ]]; then
     export JAVA_HOME="$BREW_PREFIX/opt/openjdk@21"
     export PATH="$JAVA_HOME/bin:$PATH"
   fi

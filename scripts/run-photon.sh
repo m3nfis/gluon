@@ -11,7 +11,6 @@ PHOTON_PORT="${PHOTON_PORT:-2322}"
 PHOTON_HEAP="${PHOTON_HEAP:-8g}"
 PHOTON_VERSION="${PHOTON_VERSION:-1.3.0}"
 PHOTON_JAR="${PHOTON_JAR:-$PHOTON_DATA_DIR/photon-${PHOTON_VERSION}.jar}"
-BUNDLED_JAVA="$HOME/Documents/GIT/geodata photon/jdk/jdk-21.0.8+9/Contents/Home"
 
 if command -v /usr/libexec/java_home >/dev/null 2>&1; then
   if JAVA_21_HOME="$(/usr/libexec/java_home -v 21 2>/dev/null)"; then
@@ -25,19 +24,15 @@ if java -version >/dev/null 2>&1 && java -version 2>&1 | grep -Eq 'version "(21|
   java_ok=1
 fi
 if [[ "$java_ok" -eq 0 ]]; then
-  if [[ -x "$BUNDLED_JAVA/bin/java" ]]; then
-    export JAVA_HOME="$BUNDLED_JAVA"
-    export PATH="$JAVA_HOME/bin:$PATH"
-  elif [[ -x "${HOMEBREW_PREFIX:-$HOME/homebrew}/opt/openjdk@21/bin/java" ]]; then
-    export JAVA_HOME="${HOMEBREW_PREFIX:-$HOME/homebrew}/opt/openjdk@21"
+  brew_java="${HOMEBREW_PREFIX:-$HOME/homebrew}/opt/openjdk@21"
+  if [[ -x "$brew_java/bin/java" ]]; then
+    export JAVA_HOME="$brew_java"
     export PATH="$JAVA_HOME/bin:$PATH"
   fi
 fi
 
 if ! command -v java >/dev/null 2>&1 || ! java -version >/dev/null 2>&1; then
-  echo "ERROR: Java 21+ is required for Photon." >&2
-  echo "Install Temurin 21 or set JAVA_HOME. A bundled JDK is expected at:" >&2
-  echo "  $BUNDLED_JAVA" >&2
+  echo "ERROR: Java 21+ is required for Photon. Install Temurin 21 or set JAVA_HOME." >&2
   exit 1
 fi
 

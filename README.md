@@ -4,7 +4,7 @@ IP-biased address suggest: MaxMind GeoLite2 turns a client IP into a lat/lon/cou
 
 This repo never talks to `photon.komoot.io` at runtime. Public Photon is a demo, not a dependency.
 
-Maven artifact: `geolocation-service`.
+Maven artifact: `geolocation-service`. Why ranking, IP filters, and street expansion work this way: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ---
 
@@ -48,7 +48,7 @@ src/main/resources/
 - Maven 3.9+
 - `curl`, `bzip2` (install `pbzip2` or `lbzip2` if you can — extract is much faster)
 - Python 3 only if you regenerate street abbreviations
-- Docker / Docker Compose **or** nerdctl, only if you want the container path
+- Docker / Docker Compose, only if you want the container path
 
 macOS with Homebrew:
 
@@ -166,14 +166,11 @@ The app image **does** download GeoLite2 during `docker build`. Street abbreviat
 
 # 2. Stack: Photon :2322 + API :8080
 docker compose up --build
-# Rancher Desktop / nerdctl:
-# nerdctl compose -f docker-compose.yml up --build
 ```
 
 - Photon listens on `0.0.0.0:2322` **inside** the container (required; native `run-photon.sh` stays on localhost).
 - Heap: `PHOTON_JAVA_OPTS=-Xmx8g docker compose up --build` (default is `-Xmx8g`).
 - API talks to Photon at `http://photon:2322`.
-- Compatibility filename: `docker compose -f docker-compose.staging.yml up --build` is the same stack.
 
 Rebuild the **app** image when you want newer GeoLite files. Refresh Photon by updating `./photon-data` on the host (stop the `photon` service, run `update-photon-db.sh`, start it again). Do not unpack a dump on top of a live `photon_data`.
 
@@ -211,48 +208,4 @@ mvn test
 
 `AddressSuggestCountryTest` hits live Photon on `:2322` and **skips** if nothing is listening. Unit tests do not need the planet DB.
 
----
-
-## Result ranking
-
-Photon blends a place's prominence with its distance from the bias point. On its defaults (`zoom=12`, `location_bias_scale=0.4`) a prominent far-away place outranks a nearby street — searching `eroilor` from a Cluj-Napoca IP returns the Bucharest metro station first, with Bulevardul Eroilor in Cluj only 4th.
-
-This service defaults to `zoom=14` and `location_bias_scale=0.2`, which puts the IP-local street first without discarding prominence entirely. Override with `PHOTON_ZOOM` / `PHOTON_LOCATION_BIAS_SCALE` (and `PHOTON_LIMIT` for result count); both are echoed in the `/dev/test` "fed to Photon" panel.
-
-## Search context from the IP
-
-The IP lookup supplies more than a focus point. Every suggest call turns the MaxMind record into search scope:
-
-| MaxMind field | Photon parameter | Effect |
-| --- | --- | --- |
-| latitude / longitude | `lat`, `lon` | Focus point for the distance bias |
-| country ISO code | `countrycode` | Keeps results inside the user's country |
-| location accuracy radius | `bbox` | Bounding box around the plausible area |
-| — | `layer=street` | Addresses only, so bus stops, parks and hostels drop out |
-
-The `layer` filter does the most work: Photon's `house` layer holds POIs as well as address points, so it is only added once the query contains a digit and the user is clearly typing a house number.
-
-The bounding box is a hard filter, sized as `accuracyRadiusKm x PHOTON_BBOX_MULTIPLIER` (default 3) with a floor of `PHOTON_BBOX_MIN_KM` (25 km). Above `PHOTON_BBOX_MAX_KM` (200 km) no box is applied at all: a datacentre or mobile IP can resolve to a country centroid with a 1000 km radius, and clamping that to a small box would rule out the very city the user is in. It mainly helps short prefixes: from a Cluj IP, `eroi` finds Bulevardul Eroilor instead of a street in a village 200 km away. When a bounded search comes back with fewer than `PHOTON_RELAX_THRESHOLD` results (default 1, i.e. empty), the box is dropped and the search retried, so someone filling in an address outside their IP's city still gets hits. The `/dev/test` panel names the strategy used (`ip-bounded` or `relaxed`) and the number of calls.
-
-## Street-type abbreviations
-
-People type `bd eroilor`, not `bulevardul eroilor`. Photon matches prefixes, so abbreviations that start the full word already work (`str` finds Strada, `cal` finds Calea), but clipped forms that share no prefix return nothing at all: `bd`, `bdul`, `b-dul`, `pta`, `sos`.
-
-Before searching, the service rewrites the street type into the word OpenStreetMap stores, picking the language from the country the IP resolved to:
-
-| Typed | Searched | Result |
-| --- | --- | --- |
-| `bd eroilor` / `b-dul eroilor` / `blvd eroilor` | `bulevardul eroilor` | Bulevardul Eroilor, Cluj-Napoca |
-| `pta unirii` | `piața unirii` | Piața Unirii, Cluj-Napoca |
-| `sos oltenitei` | `șoseaua oltenitei` | Șoseaua Olteniței, București |
-| `washington st` | `washington street` | (English index) |
-| `jl sudirman` / `jln ampang` | `jalan sudirman` / `jalan ampang` | Indonesia / Malaysia |
-| `hauptstr` | `hauptstraße` | (German index; compound languages glue the type to the name) |
-
-Each language has a position rule — Romanian and French put the type first, English and German last — so the rewrite only touches a token in the street-type slot, skipping over a trailing house number (`bd eroilor 5`). That rule is also what keeps English `St John's Road` from being read as `Street John's Road`, the ambiguity Photon's own synonym docs warn about, and it lets the same abbreviation mean different things per country: `st` is *strada* in Romania and *street* in the US.
-
-The table lives in `src/main/resources/street-abbreviations.json` (37 languages, 227 countries, ~1,800 variants), generated from [libpostal](https://github.com/openvenues/libpostal)'s MIT-licensed `street_types` dictionaries by `scripts/build-street-abbreviations.py`. The generator maps each MaxMind country code onto one or more of those languages (so Peruvian `av` expands as Spanish, Singaporean `jln` as Malay, Andorran `pg` as Catalan) and drops single-letter variants (libpostal maps `d` to *drive* and `r` to *road*, which match far too much mid-typing) plus any variant claimed by two street types. CJK, Thai, and similar unspaced writing systems are omitted — this rewriter tokenizes on whitespace — and those countries are left unmapped rather than guessed. Re-run the script to pick up upstream changes; nothing is fetched at runtime. Disable the whole feature with `GEOCODER_EXPAND_STREET_TYPES=false`.
-
-If an expanded query finds nothing, the service retries once with the user's original wording, so a bad expansion can never leave the form with no suggestions.
-
-Two MaxMind fields are deliberately unused: the **postal code** is a coarse representative code and matches fuzzily in Photon (`400058` + `eroilor` returns streets in Satu Mare and Buzău), and feeding the **city name** into Photon's `/structured` endpoint constrains results so hard that a street from another city silently returns an unrelated street from the IP's city. Both filters can be toggled off with `PHOTON_COUNTRY_FILTER=false` and `PHOTON_BBOX_ENABLED=false`.
+Ranking, IP filters, street expansion, and rejected approaches: [ARCHITECTURE.md](ARCHITECTURE.md).

@@ -1,0 +1,28 @@
+# Photon 1.x (Java 21). The planet index is NOT copied into the image —
+# bind-mount the host's ./photon-data directory at /data.
+FROM eclipse-temurin:21-jre-jammy
+
+ARG PHOTON_VERSION=1.3.0
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends curl ca-certificates \
+ && rm -rf /var/lib/apt/lists/* \
+ && mkdir -p /opt/photon /data
+
+RUN curl -fL --retry 5 --retry-delay 2 --retry-all-errors \
+      -o /opt/photon/photon.jar \
+      "https://github.com/komoot/photon/releases/download/${PHOTON_VERSION}/photon-${PHOTON_VERSION}.jar" \
+ && test "$(wc -c < /opt/photon/photon.jar | tr -d ' ')" -gt 10000000
+
+COPY scripts/docker-photon-entrypoint.sh /usr/local/bin/docker-photon-entrypoint.sh
+RUN chmod +x /usr/local/bin/docker-photon-entrypoint.sh
+
+WORKDIR /data
+EXPOSE 2322
+ENV PHOTON_DATA_DIR=/data
+ENV JAVA_TOOL_OPTIONS=-Xmx8g
+
+HEALTHCHECK --interval=15s --timeout=5s --start-period=240s --retries=20 \
+  CMD curl -fsS "http://127.0.0.1:2322/api?q=test&limit=1" >/dev/null || exit 1
+
+ENTRYPOINT ["/usr/local/bin/docker-photon-entrypoint.sh"]

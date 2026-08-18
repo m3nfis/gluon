@@ -1,0 +1,2781 @@
+{
+  "_source": "libpostal street_types dictionaries (MIT) - regenerate with scripts/build-street-abbreviations.py",
+  "countries": {
+    "AD": [
+      "ca",
+      "es",
+      "fr"
+    ],
+    "AE": [
+      "en"
+    ],
+    "AG": [
+      "en"
+    ],
+    "AI": [
+      "en"
+    ],
+    "AO": [
+      "pt"
+    ],
+    "AR": [
+      "es"
+    ],
+    "AS": [
+      "en"
+    ],
+    "AT": [
+      "de"
+    ],
+    "AU": [
+      "en"
+    ],
+    "AW": [
+      "nl"
+    ],
+    "AX": [
+      "sv"
+    ],
+    "AZ": [
+      "az"
+    ],
+    "BA": [
+      "bs",
+      "hr",
+      "sr"
+    ],
+    "BB": [
+      "en"
+    ],
+    "BD": [
+      "en"
+    ],
+    "BE": [
+      "nl",
+      "fr",
+      "de"
+    ],
+    "BF": [
+      "fr"
+    ],
+    "BG": [
+      "bg"
+    ],
+    "BH": [
+      "en"
+    ],
+    "BI": [
+      "fr"
+    ],
+    "BJ": [
+      "fr"
+    ],
+    "BL": [
+      "fr"
+    ],
+    "BM": [
+      "en"
+    ],
+    "BN": [
+      "ms",
+      "en"
+    ],
+    "BO": [
+      "es"
+    ],
+    "BQ": [
+      "nl"
+    ],
+    "BR": [
+      "pt"
+    ],
+    "BS": [
+      "en"
+    ],
+    "BW": [
+      "en"
+    ],
+    "BY": [
+      "be",
+      "ru"
+    ],
+    "BZ": [
+      "en",
+      "es"
+    ],
+    "CA": [
+      "en",
+      "fr"
+    ],
+    "CC": [
+      "en"
+    ],
+    "CD": [
+      "fr"
+    ],
+    "CF": [
+      "fr"
+    ],
+    "CG": [
+      "fr"
+    ],
+    "CH": [
+      "de",
+      "fr",
+      "it"
+    ],
+    "CI": [
+      "fr"
+    ],
+    "CK": [
+      "en"
+    ],
+    "CL": [
+      "es"
+    ],
+    "CM": [
+      "fr",
+      "en"
+    ],
+    "CO": [
+      "es"
+    ],
+    "CR": [
+      "es"
+    ],
+    "CU": [
+      "es"
+    ],
+    "CV": [
+      "pt"
+    ],
+    "CW": [
+      "nl"
+    ],
+    "CX": [
+      "en"
+    ],
+    "CY": [
+      "el",
+      "en"
+    ],
+    "CZ": [
+      "cs"
+    ],
+    "DE": [
+      "de"
+    ],
+    "DJ": [
+      "fr"
+    ],
+    "DK": [
+      "da"
+    ],
+    "DM": [
+      "en"
+    ],
+    "DO": [
+      "es"
+    ],
+    "DZ": [
+      "fr"
+    ],
+    "EC": [
+      "es"
+    ],
+    "EE": [
+      "et"
+    ],
+    "EG": [
+      "en"
+    ],
+    "EH": [
+      "es"
+    ],
+    "ES": [
+      "es",
+      "ca",
+      "eu",
+      "gl"
+    ],
+    "ET": [
+      "en"
+    ],
+    "FI": [
+      "fi",
+      "sv"
+    ],
+    "FJ": [
+      "en"
+    ],
+    "FK": [
+      "en"
+    ],
+    "FM": [
+      "en"
+    ],
+    "FO": [
+      "da"
+    ],
+    "FR": [
+      "fr"
+    ],
+    "GA": [
+      "fr"
+    ],
+    "GB": [
+      "en"
+    ],
+    "GD": [
+      "en"
+    ],
+    "GF": [
+      "fr"
+    ],
+    "GG": [
+      "en"
+    ],
+    "GH": [
+      "en"
+    ],
+    "GI": [
+      "en"
+    ],
+    "GL": [
+      "da"
+    ],
+    "GM": [
+      "en"
+    ],
+    "GN": [
+      "fr"
+    ],
+    "GP": [
+      "fr"
+    ],
+    "GQ": [
+      "es",
+      "fr",
+      "pt"
+    ],
+    "GR": [
+      "el"
+    ],
+    "GS": [
+      "en"
+    ],
+    "GT": [
+      "es"
+    ],
+    "GW": [
+      "pt"
+    ],
+    "GY": [
+      "en"
+    ],
+    "HK": [
+      "en"
+    ],
+    "HN": [
+      "es"
+    ],
+    "HR": [
+      "hr"
+    ],
+    "HT": [
+      "fr"
+    ],
+    "HU": [
+      "hu"
+    ],
+    "ID": [
+      "id"
+    ],
+    "IE": [
+      "en"
+    ],
+    "IL": [
+      "en"
+    ],
+    "IM": [
+      "en"
+    ],
+    "IN": [
+      "en"
+    ],
+    "IO": [
+      "en"
+    ],
+    "IQ": [
+      "en"
+    ],
+    "IS": [
+      "is"
+    ],
+    "IT": [
+      "it"
+    ],
+    "JE": [
+      "en"
+    ],
+    "JM": [
+      "en"
+    ],
+    "JO": [
+      "en"
+    ],
+    "KE": [
+      "en"
+    ],
+    "KG": [
+      "ru"
+    ],
+    "KH": [
+      "en"
+    ],
+    "KI": [
+      "en"
+    ],
+    "KM": [
+      "fr"
+    ],
+    "KN": [
+      "en"
+    ],
+    "KW": [
+      "en"
+    ],
+    "KY": [
+      "en"
+    ],
+    "KZ": [
+      "ru"
+    ],
+    "LB": [
+      "fr",
+      "en"
+    ],
+    "LC": [
+      "en"
+    ],
+    "LI": [
+      "de"
+    ],
+    "LK": [
+      "en"
+    ],
+    "LR": [
+      "en"
+    ],
+    "LS": [
+      "en"
+    ],
+    "LT": [
+      "lt"
+    ],
+    "LU": [
+      "fr",
+      "de"
+    ],
+    "LY": [
+      "en"
+    ],
+    "MA": [
+      "fr"
+    ],
+    "MC": [
+      "fr"
+    ],
+    "MD": [
+      "ro"
+    ],
+    "ME": [
+      "sr"
+    ],
+    "MF": [
+      "fr"
+    ],
+    "MG": [
+      "fr"
+    ],
+    "MH": [
+      "en"
+    ],
+    "ML": [
+      "fr"
+    ],
+    "MM": [
+      "en"
+    ],
+    "MO": [
+      "pt",
+      "en"
+    ],
+    "MP": [
+      "en"
+    ],
+    "MQ": [
+      "fr"
+    ],
+    "MR": [
+      "fr"
+    ],
+    "MS": [
+      "en"
+    ],
+    "MT": [
+      "en"
+    ],
+    "MU": [
+      "en",
+      "fr"
+    ],
+    "MV": [
+      "en"
+    ],
+    "MW": [
+      "en"
+    ],
+    "MX": [
+      "es"
+    ],
+    "MY": [
+      "ms",
+      "en"
+    ],
+    "MZ": [
+      "pt"
+    ],
+    "NA": [
+      "en",
+      "af"
+    ],
+    "NC": [
+      "fr"
+    ],
+    "NE": [
+      "fr"
+    ],
+    "NF": [
+      "en"
+    ],
+    "NG": [
+      "en"
+    ],
+    "NI": [
+      "es"
+    ],
+    "NL": [
+      "nl"
+    ],
+    "NO": [
+      "nb"
+    ],
+    "NP": [
+      "en"
+    ],
+    "NR": [
+      "en"
+    ],
+    "NU": [
+      "en"
+    ],
+    "NZ": [
+      "en"
+    ],
+    "OM": [
+      "en"
+    ],
+    "PA": [
+      "es"
+    ],
+    "PE": [
+      "es"
+    ],
+    "PF": [
+      "fr"
+    ],
+    "PG": [
+      "en"
+    ],
+    "PH": [
+      "en"
+    ],
+    "PK": [
+      "en"
+    ],
+    "PL": [
+      "pl"
+    ],
+    "PM": [
+      "fr"
+    ],
+    "PN": [
+      "en"
+    ],
+    "PR": [
+      "es",
+      "en"
+    ],
+    "PS": [
+      "en"
+    ],
+    "PT": [
+      "pt"
+    ],
+    "PW": [
+      "en"
+    ],
+    "PY": [
+      "es"
+    ],
+    "QA": [
+      "en"
+    ],
+    "RE": [
+      "fr"
+    ],
+    "RO": [
+      "ro"
+    ],
+    "RS": [
+      "sr"
+    ],
+    "RU": [
+      "ru"
+    ],
+    "RW": [
+      "en",
+      "fr"
+    ],
+    "SA": [
+      "en"
+    ],
+    "SB": [
+      "en"
+    ],
+    "SC": [
+      "en",
+      "fr"
+    ],
+    "SD": [
+      "en"
+    ],
+    "SE": [
+      "sv"
+    ],
+    "SG": [
+      "en",
+      "ms"
+    ],
+    "SH": [
+      "en"
+    ],
+    "SI": [
+      "sl"
+    ],
+    "SJ": [
+      "nb"
+    ],
+    "SK": [
+      "sk"
+    ],
+    "SL": [
+      "en"
+    ],
+    "SM": [
+      "it"
+    ],
+    "SN": [
+      "fr"
+    ],
+    "SR": [
+      "nl"
+    ],
+    "SS": [
+      "en"
+    ],
+    "ST": [
+      "pt"
+    ],
+    "SV": [
+      "es"
+    ],
+    "SX": [
+      "nl",
+      "en"
+    ],
+    "SZ": [
+      "en"
+    ],
+    "TC": [
+      "en"
+    ],
+    "TD": [
+      "fr"
+    ],
+    "TF": [
+      "fr"
+    ],
+    "TG": [
+      "fr"
+    ],
+    "TJ": [
+      "ru"
+    ],
+    "TK": [
+      "en"
+    ],
+    "TL": [
+      "pt"
+    ],
+    "TM": [
+      "ru"
+    ],
+    "TN": [
+      "fr"
+    ],
+    "TO": [
+      "en"
+    ],
+    "TR": [
+      "tr"
+    ],
+    "TT": [
+      "en"
+    ],
+    "TV": [
+      "en"
+    ],
+    "TZ": [
+      "en"
+    ],
+    "UA": [
+      "uk"
+    ],
+    "UG": [
+      "en"
+    ],
+    "UM": [
+      "en"
+    ],
+    "US": [
+      "en"
+    ],
+    "UY": [
+      "es"
+    ],
+    "UZ": [
+      "ru"
+    ],
+    "VA": [
+      "it"
+    ],
+    "VC": [
+      "en"
+    ],
+    "VE": [
+      "es"
+    ],
+    "VG": [
+      "en"
+    ],
+    "VI": [
+      "en"
+    ],
+    "VN": [
+      "vi"
+    ],
+    "VU": [
+      "en",
+      "fr"
+    ],
+    "WF": [
+      "fr"
+    ],
+    "WS": [
+      "en"
+    ],
+    "XK": [
+      "sr"
+    ],
+    "YE": [
+      "en"
+    ],
+    "YT": [
+      "fr"
+    ],
+    "ZA": [
+      "en",
+      "af"
+    ],
+    "ZM": [
+      "en"
+    ],
+    "ZW": [
+      "en"
+    ]
+  },
+  "languages": {
+    "af": {
+      "position": "suffix",
+      "compound": true,
+      "expansions": {
+        "blvd": "boulevard",
+        "dk": "dijk",
+        "dwstr": "dwarsstraat",
+        "dwwg": "dwarsweg",
+        "kd": "kade",
+        "ln": "laan",
+        "pk": "park",
+        "pln": "plein",
+        "plnts": "plantsoen",
+        "sngl": "singel",
+        "str": "straat",
+        "stwg": "steenweg",
+        "verl": "verlengde",
+        "wg": "weg"
+      }
+    },
+    "az": {
+      "position": "suffix",
+      "compound": false,
+      "expansions": {
+        "bul": "bulvar",
+        "cixilmaz": "çıxılmaz",
+        "kuce": "küçə",
+        "kucesi": "küçəsi",
+        "sahe": "sahə",
+        "xett": "xətt"
+      }
+    },
+    "be": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "al": "alieja",
+        "bul": "bulvar",
+        "bulv": "bulvar",
+        "dar": "daroha",
+        "lin": "linija",
+        "nab": "nabiarežnaja",
+        "pl": "plošča",
+        "pr": "prajezd",
+        "prasp": "praspiekt",
+        "tup": "tupik",
+        "vul": "vulica",
+        "zav": "zavulak",
+        "ал": "алея",
+        "бул": "бульвар",
+        "бульв": "бульвар",
+        "вул": "вуліца",
+        "дар": "дарога",
+        "зав": "завулак",
+        "лін": "лінія",
+        "наб": "набярэжная",
+        "пл": "плошча",
+        "пр": "праезд",
+        "прасп": "праспект",
+        "туп": "тупік"
+      }
+    },
+    "bg": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "bul": "bulevard",
+        "pl": "ploshtad",
+        "ul": "ulitsa",
+        "бул": "Булевард",
+        "пл": "площад",
+        "ул": "улица"
+      }
+    },
+    "bs": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "al": "aleja",
+        "av": "avenija",
+        "bul": "bulevar",
+        "ul": "ulica"
+      }
+    },
+    "ca": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "auto": "autopista",
+        "autop": "autopista",
+        "autov": "autovia",
+        "av": "avinguda",
+        "avd": "avinguda",
+        "avda": "avinguda",
+        "avgda": "avinguda",
+        "carra": "carrera",
+        "carro": "carreró",
+        "cint": "cinturó",
+        "cra": "carrera",
+        "cro": "carreró",
+        "ctra": "carretera",
+        "diag": "diagonal",
+        "drec": "drecera",
+        "entr": "entrada",
+        "gv": "gran vía",
+        "pca": "plaça",
+        "pdis": "passadís",
+        "pg": "passeig",
+        "pl": "plaça",
+        "plc": "plaça",
+        "ptal": "portal",
+        "ptge": "passatge",
+        "rbla": "rambla",
+        "rda": "ronda",
+        "rtda": "rotonda",
+        "sort": "sortida",
+        "trv": "travessia",
+        "trval": "transversal",
+        "trvsal": "transversal"
+      }
+    },
+    "cs": {
+      "position": "suffix",
+      "compound": false,
+      "expansions": {
+        "nabr": "nábřeží",
+        "nam": "náměstí",
+        "tr": "třída",
+        "ul": "ulice"
+      }
+    },
+    "da": {
+      "position": "suffix",
+      "compound": true,
+      "expansions": {
+        "anlaeg": "anlæg",
+        "hoj": "høj",
+        "hojen": "højen",
+        "kaer": "kær",
+        "kraenten": "krænten",
+        "laengen": "længen",
+        "straede": "stræde",
+        "vaenge": "vænge"
+      }
+    },
+    "de": {
+      "position": "suffix",
+      "compound": true,
+      "expansions": {
+        "al": "allee",
+        "bd": "boulevard",
+        "bf": "bahnhof",
+        "bhf": "bahnhof",
+        "br": "brücke",
+        "bruecke": "brücke",
+        "buehl": "bühl",
+        "ch": "chaussee",
+        "fh": "forsthaus",
+        "pl": "platz",
+        "qu": "quelle",
+        "rww": "rundwanderweg",
+        "sdlg": "siedlung",
+        "stg": "stiege",
+        "str": "straße",
+        "ws": "wiese"
+      }
+    },
+    "el": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "leof": "leofóros",
+        "odhos": "odós",
+        "pl": "plateía",
+        "λεωφ": "λεωφόρος",
+        "πλ": "πλατεία"
+      }
+    },
+    "en": {
+      "position": "suffix",
+      "compound": false,
+      "expansions": {
+        "abby": "abbey",
+        "acc": "access",
+        "accs": "access",
+        "acrs": "acres",
+        "al": "alley",
+        "alee": "alley",
+        "allwy": "alleyway",
+        "ally": "alley",
+        "allyway": "alleyway",
+        "alwy": "alleyway",
+        "aly": "alley",
+        "ambl": "amble",
+        "ancg": "anchorage",
+        "anx": "annex",
+        "apch": "approach",
+        "app": "approach",
+        "appartments": "apartments",
+        "appr": "approach",
+        "apts": "apartments",
+        "arc": "arcade",
+        "art": "artery",
+        "artl": "arterial",
+        "arty": "artery",
+        "aut": "autoroute",
+        "av": "avenue",
+        "ave": "avenue",
+        "aven": "avenue",
+        "avens": "avenues",
+        "avenu": "avenue",
+        "avenus": "avenues",
+        "aves": "avenues",
+        "avn": "avenue",
+        "avns": "avenues",
+        "avnu": "avenue",
+        "avnue": "avenue",
+        "avnues": "avenues",
+        "avnus": "avenues",
+        "avs": "avenues",
+        "baech": "beach",
+        "basn": "basin",
+        "bayoo": "bayou",
+        "bch": "beach",
+        "bd": "boulevard",
+        "bde": "boulevard",
+        "bdge": "bridge",
+        "bdwy": "broadway",
+        "bdy": "boundary",
+        "beech": "beach",
+        "bg": "burg",
+        "bk": "back",
+        "blck": "block",
+        "blf": "bluff",
+        "blfs": "bluff",
+        "blk": "block",
+        "blt": "belt",
+        "bluf": "bluff",
+        "bluffs": "bluff",
+        "blv": "boulevard",
+        "blvd": "boulevard",
+        "blvde": "boulevard",
+        "blvrd": "boulevard",
+        "bnd": "bend",
+        "bnk": "bank",
+        "bot": "bottom",
+        "bottm": "bottom",
+        "bottms": "bottoms",
+        "boul": "boulevard",
+        "boulavard": "boulevard",
+        "boulevarde": "boulevard",
+        "boulv": "boulevard",
+        "bps": "bypass",
+        "brce": "brace",
+        "brch": "branch",
+        "brdg": "bridge",
+        "brdway": "broadway",
+        "brg": "bridge",
+        "brgs": "burgs",
+        "bri": "bridge",
+        "brks": "brooks",
+        "brnch": "branch",
+        "brw": "brow",
+        "bsn": "basin",
+        "bte": "butte",
+        "btm": "bottom",
+        "btms": "bottoms",
+        "btte": "butte",
+        "bttm": "bottom",
+        "bttms": "bottoms",
+        "burw": "burrow",
+        "bvd": "boulevard",
+        "bway": "broadway",
+        "bwk": "boardwalk",
+        "bwlk": "boardwalk",
+        "bwy": "broadway",
+        "by": "bay",
+        "byp": "bypass",
+        "bypa": "bypass",
+        "byps": "bypass",
+        "byu": "bayou",
+        "bywy": "byway",
+        "caus": "causeway",
+        "cause": "causeway",
+        "causewy": "causeway",
+        "cct": "circuit",
+        "cds": "cul de sac",
+        "ce": "cove",
+        "cen": "center",
+        "centre": "center",
+        "cetr": "center",
+        "cft": "croft",
+        "chas": "chase",
+        "chgwy": "county highway",
+        "chi": "county highway",
+        "chw": "county highway",
+        "chway": "county highway",
+        "chwy": "county highway",
+        "ci": "circuit",
+        "cir": "circle",
+        "circ": "circuit",
+        "circel": "circle",
+        "circt": "circuit",
+        "cirlce": "circle",
+        "cirs": "circles",
+        "cirt": "circuit",
+        "cl": "close",
+        "clde": "colonnade",
+        "clf": "cliff",
+        "clfs": "cliffs",
+        "clm": "claim",
+        "clnde": "colonnade",
+        "clr": "cluster",
+        "cls": "close",
+        "clse": "close",
+        "clstr": "cluster",
+        "clt": "circlet",
+        "cm": "common",
+        "cmmn": "common",
+        "cmmns": "commons",
+        "cmn": "common",
+        "cmns": "commons",
+        "cnc": "concourse",
+        "cncd": "concord",
+        "cncrd": "concord",
+        "cnctr": "connector",
+        "cnr": "corner",
+        "cnrs": "corners",
+        "cntn": "connection",
+        "cnwy": "centreway",
+        "cnyn": "canyon",
+        "cohgwy": "county highway",
+        "cohi": "county highway",
+        "cohw": "county highway",
+        "cohway": "county highway",
+        "cohwy": "county highway",
+        "com": "common",
+        "comm": "common",
+        "comms": "commons",
+        "con": "concourse",
+        "conc": "concession",
+        "concs": "concourse",
+        "concse": "concourse",
+        "conr": "connector",
+        "cord": "county road",
+        "cors": "corners",
+        "cort": "county route",
+        "corte": "county route",
+        "countytouringroute": "county route",
+        "cov": "cove",
+        "cowy": "crossway",
+        "cpe": "cape",
+        "cps": "copse",
+        "crc": "circus",
+        "crcs": "circus",
+        "crct": "circuit",
+        "crecent": "crescent",
+        "cres": "crescent",
+        "crf": "crief",
+        "crk": "creek",
+        "crn": "corner",
+        "crns": "corners",
+        "crs": "crescent",
+        "crse": "course",
+        "crsg": "crossing",
+        "crss": "cross",
+        "crst": "crest",
+        "crte": "county route",
+        "crts": "courts",
+        "crv": "curve",
+        "crve": "curve",
+        "cs": "cross",
+        "csac": "cul de sac",
+        "cseo": "corseo",
+        "csg": "crossing",
+        "cso": "corso",
+        "cst": "crest",
+        "csway": "causeway",
+        "cswy": "causeway",
+        "ct": "court",
+        "ctg": "cutting",
+        "ctr": "center",
+        "ctrs": "centers",
+        "cts": "courts",
+        "cttg": "cutting",
+        "ctyd": "courtyard",
+        "ctyhgwy": "county highway",
+        "ctyhi": "county highway",
+        "ctyhw": "county highway",
+        "ctyhway": "county highway",
+        "ctyhwy": "county highway",
+        "ctyrd": "county road",
+        "ctyrt": "county route",
+        "ctyrte": "county route",
+        "curv": "curve",
+        "cusac": "cul de sac",
+        "cutt": "cutting",
+        "cuwy": "cruiseway",
+        "cv": "cove",
+        "cvan": "caravan",
+        "cve": "curve",
+        "cvn": "caravan",
+        "cway": "causeway",
+        "cxn": "connection",
+        "cyd": "courtyard",
+        "cyn": "canyon",
+        "devn": "deviation",
+        "div": "divide",
+        "divers": "diversion",
+        "dle": "dale",
+        "dn": "down",
+        "dns": "downs",
+        "dr": "drive",
+        "drov": "drove",
+        "drv": "drive",
+        "drvwy": "driveway",
+        "drwy": "driveway",
+        "dstr": "distributor",
+        "dv": "drive",
+        "dve": "drive",
+        "dvwy": "driveway",
+        "dway": "driveway",
+        "dwns": "downs",
+        "dwy": "driveway",
+        "edg": "edge",
+        "elb": "elbow",
+        "ent": "entrance",
+        "entr": "entrance",
+        "esmt": "easement",
+        "esp": "esplanade",
+        "espl": "esplanade",
+        "est": "estate",
+        "ests": "estates",
+        "ex": "extension",
+        "exp": "expressway",
+        "expway": "expressway",
+        "expwy": "expressway",
+        "expy": "expressway",
+        "ext": "extension",
+        "exten": "extension",
+        "extn": "extension",
+        "exts": "extensions",
+        "exwy": "expressway",
+        "fawy": "fairway",
+        "fd": "field",
+        "fds": "fields",
+        "fit": "firetrail",
+        "fitr": "firetrail",
+        "fld": "field",
+        "flds": "fields",
+        "fline": "fireline",
+        "flne": "fireline",
+        "fls": "falls",
+        "flt": "flat",
+        "flts": "flats",
+        "fm": "farm to market",
+        "fmtn": "formation",
+        "folw": "follow",
+        "form": "formation",
+        "fr": "frontage",
+        "frd": "ford",
+        "frm": "farm",
+        "frms": "farms",
+        "frnt": "front",
+        "frtg": "frontage",
+        "frwy": "freeway",
+        "fry": "ferry",
+        "fshr": "foreshore",
+        "ftrk": "firetrack",
+        "ftwy": "footway",
+        "fw": "freeway",
+        "fway": "freeway",
+        "fwy": "freeway",
+        "ga": "gate",
+        "gbd": "grand boulevard",
+        "gbde": "grand boulevard",
+        "gbld": "grand boulevard",
+        "gblvd": "grand boulevard",
+        "gblvrd": "grand boulevard",
+        "gboul": "grand boulevard",
+        "gbvd": "grand boulevard",
+        "gdbd": "grand boulevard",
+        "gdbde": "grand boulevard",
+        "gdbld": "grand boulevard",
+        "gdblvd": "grand boulevard",
+        "gdblvrd": "grand boulevard",
+        "gdboul": "grand boulevard",
+        "gdbvd": "grand boulevard",
+        "gdn": "garden",
+        "gdns": "gardens",
+        "gl": "glade",
+        "glch": "gulch",
+        "gld": "glade",
+        "glde": "glade",
+        "gln": "glen",
+        "gly": "gully",
+        "gn": "green",
+        "gp": "gap",
+        "gr": "grove",
+        "gra": "grange",
+        "grbd": "grand boulevard",
+        "grbde": "grand boulevard",
+        "grbld": "grand boulevard",
+        "grblvd": "grand boulevard",
+        "grblvrd": "grand boulevard",
+        "grboul": "grand boulevard",
+        "grbvd": "grand boulevard",
+        "grd": "garden",
+        "grdbd": "grand boulevard",
+        "grdbde": "grand boulevard",
+        "grdbld": "grand boulevard",
+        "grdblvd": "grand boulevard",
+        "grdblvrd": "grand boulevard",
+        "grdboul": "grand boulevard",
+        "grdbvd": "grand boulevard",
+        "grdn": "garden",
+        "grdns": "gardens",
+        "grds": "gardens",
+        "gren": "green",
+        "grn": "green",
+        "grnd": "ground",
+        "grnds": "grounds",
+        "gro": "grove",
+        "grv": "grove",
+        "grve": "grove",
+        "grwy": "greenway",
+        "gte": "gate",
+        "gtes": "gates",
+        "gtway": "gateway",
+        "gtwy": "gateway",
+        "gway": "gateway",
+        "gwy": "gateway",
+        "harbour": "harbor",
+        "havn": "haven",
+        "hbr": "harbor",
+        "hbrs": "harbors",
+        "hd": "head",
+        "hds": "heads",
+        "heth": "heath",
+        "hghlds": "highlands",
+        "hghts": "heights",
+        "hglds": "highlands",
+        "hgths": "heights",
+        "hgts": "heights",
+        "hgwy": "highway",
+        "hi": "highway",
+        "hieghts": "heights",
+        "hils": "hills",
+        "hird": "highroad",
+        "hl": "hill",
+        "hlds": "highlands",
+        "hllw": "hollow",
+        "hls": "hills",
+        "hngr": "hanger",
+        "holw": "hollow",
+        "hrbr": "harbor",
+        "hrd": "highroad",
+        "ht": "heights",
+        "hth": "heath",
+        "hts": "heights",
+        "hvn": "haven",
+        "hw": "highway",
+        "hway": "highway",
+        "hwy": "highway",
+        "hwye": "highway",
+        "hywy": "highway",
+        "id": "island",
+        "ids": "islands",
+        "ih": "interstate",
+        "imp": "impasse",
+        "inlt": "inlet",
+        "intchg": "interchange",
+        "intg": "interchange",
+        "intn": "intersection",
+        "intsctn": "intersection",
+        "is": "island",
+        "isl": "island",
+        "isld": "island",
+        "islds": "islands",
+        "iss": "islands",
+        "jct": "junction",
+        "jctn": "junction",
+        "jcts": "junctions",
+        "jnc": "junction",
+        "jnct": "junction",
+        "jtn": "junction",
+        "junct": "junction",
+        "knl": "knoll",
+        "knls": "knolls",
+        "knol": "knoll",
+        "ky": "key",
+        "kys": "keys",
+        "la": "lane",
+        "ladr": "ladder",
+        "lagn": "lagoon",
+        "lagon": "lagoon",
+        "landng": "landing",
+        "ldg": "landing",
+        "lf": "loaf",
+        "lgn": "lagoon",
+        "lgt": "light",
+        "lit": "little",
+        "litl": "little",
+        "littl": "little",
+        "lk": "link",
+        "lkt": "lookout",
+        "lmts": "limits",
+        "lndg": "landing",
+        "lnk": "link",
+        "lnwy": "laneway",
+        "lp": "loop",
+        "lps": "loops",
+        "ltl": "little",
+        "lttl": "little",
+        "lynn": "lynne",
+        "md": "mead",
+        "mdr": "meander",
+        "mdw": "meadow",
+        "mdws": "meadows",
+        "mead": "meadows",
+        "mi": "mile",
+        "mls": "mills",
+        "mndr": "meander",
+        "mnr": "manor",
+        "mr": "meander",
+        "mt": "mount",
+        "mtwy": "motorway",
+        "mw": "mew",
+        "mway": "motorway",
+        "mws": "mews",
+        "mwy": "motorway",
+        "nbr": "number",
+        "nk": "nook",
+        "nmbr": "number",
+        "no": "number",
+        "nr": "number",
+        "num": "number",
+        "nvs": "neaves",
+        "opas": "overpass",
+        "otlk": "outlook",
+        "otlt": "outlet",
+        "out": "outlook",
+        "ovlk": "overlook",
+        "ovrb": "overbridge",
+        "padk": "paddock",
+        "pard": "parade",
+        "parkland": "parklands",
+        "parkwy": "parkway",
+        "pasg": "passage",
+        "pass": "passage",
+        "pckt": "pocket",
+        "pde": "parade",
+        "phwy": "pathway",
+        "piaz": "piazza",
+        "piont": "point",
+        "pke": "pike",
+        "pkld": "parklands",
+        "pklds": "parklands",
+        "pkt": "pocket",
+        "pkw": "parkway",
+        "pkway": "parkway",
+        "pkwy": "parkway",
+        "pkwys": "parkways",
+        "pky": "parkway",
+        "pla": "place",
+        "plac": "place",
+        "plat": "plateau",
+        "plc": "place",
+        "plms": "palms",
+        "pln": "plain",
+        "plns": "plains",
+        "pls": "plains",
+        "plt": "plateau",
+        "plz": "plaza",
+        "plza": "plaza",
+        "pn": "pine",
+        "pne": "pine",
+        "pnes": "pines",
+        "pns": "pines",
+        "pnt": "point",
+        "pnte": "pointe",
+        "pokt": "pocket",
+        "prd": "parade",
+        "prde": "parade",
+        "prk": "park",
+        "prkw": "parkway",
+        "prkway": "parkway",
+        "prkwy": "parkway",
+        "prm": "promenade",
+        "prom": "promenade",
+        "prrs": "priors",
+        "prts": "ports",
+        "ps": "pass",
+        "psge": "passage",
+        "psla": "peninsula",
+        "pt": "point",
+        "pte": "pointe",
+        "pth": "path",
+        "pthway": "pathway",
+        "pthwy": "pathway",
+        "ptway": "pathway",
+        "ptwy": "pathway",
+        "pur": "pursuit",
+        "pvt": "private",
+        "pway": "pathway",
+        "pwy": "parkway",
+        "pz": "plaza",
+        "pzza": "piazza",
+        "qdgl": "quadrangle",
+        "qdrt": "quadrant",
+        "quy": "quay",
+        "quys": "quays",
+        "qy": "quay",
+        "qys": "quays",
+        "ra": "ramble",
+        "radl": "radial",
+        "ran": "ranae",
+        "rang": "range",
+        "rangerd": "range road",
+        "raod": "road",
+        "raods": "roads",
+        "rch": "reach",
+        "rd": "road",
+        "rdg": "ridge",
+        "rdge": "ridge",
+        "rdgs": "ridges",
+        "rdgwy": "ridgeway",
+        "rds": "roads",
+        "rdsd": "roadside",
+        "rdw": "roadway",
+        "rdwy": "roadway",
+        "rdy": "roadway",
+        "res": "reserve",
+        "resrv": "reserve",
+        "resv": "reserve",
+        "rgerd": "range road",
+        "rgwy": "ridgeway",
+        "ri": "rise",
+        "rks": "rocks",
+        "rmbl": "ramble",
+        "rmp": "ramp",
+        "rn": "run",
+        "rnch": "ranch",
+        "rnd": "round",
+        "rnde": "ronde",
+        "rng": "range",
+        "rnge": "range",
+        "ro": "road",
+        "roa": "road",
+        "rofw": "right of way",
+        "row": "right of way",
+        "rowy": "right of way",
+        "rpd": "rapid",
+        "rpds": "rapids",
+        "rsbl": "rosebowl",
+        "rserv": "reserve",
+        "rserve": "reserve",
+        "rsrv": "reserve",
+        "rsrve": "reserve",
+        "rst": "rest",
+        "rte": "route",
+        "rtn": "return",
+        "rtt": "retreat",
+        "rty": "rotary",
+        "rvra": "riviera",
+        "rvwy": "riverway",
+        "rw": "row",
+        "sbwy": "subway",
+        "sdg": "siding",
+        "sdng": "siding",
+        "servicerd": "service road",
+        "sh": "state highway",
+        "shgwy": "state highway",
+        "shi": "state highway",
+        "shighway": "state highway",
+        "shl": "shoal",
+        "shls": "shoals",
+        "shnt": "shunt",
+        "shor": "shore",
+        "shors": "shores",
+        "shr": "shore",
+        "shrs": "shores",
+        "shun": "shunt",
+        "shw": "state highway",
+        "shway": "state highway",
+        "shwy": "state highway",
+        "skwy": "skyway",
+        "slp": "slope",
+        "slpe": "slope",
+        "smt": "summit",
+        "snd": "sound",
+        "spc": "space",
+        "spg": "spring",
+        "spgs": "springs",
+        "spns": "springs",
+        "spr": "spur",
+        "sprn": "spring",
+        "sprng": "spring",
+        "sprngs": "springs",
+        "sq": "square",
+        "sqr": "square",
+        "sqs": "squares",
+        "srd": "state road",
+        "sroad": "state road",
+        "sroute": "state route",
+        "srt": "state route",
+        "srte": "state route",
+        "st": "street",
+        "staterd": "state road",
+        "statert": "state route",
+        "staterte": "state route",
+        "sth": "state highway",
+        "sthgwy": "state highway",
+        "sthi": "state highway",
+        "sthighway": "state highway",
+        "sthw": "state highway",
+        "sthway": "state highway",
+        "sthwy": "state highway",
+        "stps": "steps",
+        "str": "street",
+        "strav": "stravenue",
+        "strds": "strands",
+        "stre": "street",
+        "stree": "street",
+        "strnd": "strand",
+        "strnds": "strands",
+        "stroad": "state road",
+        "stroute": "state route",
+        "strp": "strip",
+        "strs": "stairs",
+        "strte": "state route",
+        "strway": "stairway",
+        "strwy": "stairway",
+        "sts": "streets",
+        "stwy": "stairway",
+        "subdiv": "subdivision",
+        "sumt": "summit",
+        "svcrd": "service road",
+        "svcroad": "service road",
+        "svcwy": "serviceway",
+        "svrd": "service road",
+        "svwy": "serviceway",
+        "swy": "serviceway",
+        "tce": "terrace",
+        "ter": "terrace",
+        "terace": "terrace",
+        "terr": "terrace",
+        "terrac": "terrace",
+        "terrasse": "terrace",
+        "th": "township highway",
+        "thfr": "thoroughfare",
+        "thgwy": "township highway",
+        "thi": "township highway",
+        "thick": "thicket",
+        "thor": "thoroughfare",
+        "thro": "throughway",
+        "throughfare": "thoroughfare",
+        "thru": "throughway",
+        "thruway": "throughway",
+        "thw": "township highway",
+        "thway": "township highway",
+        "tkwy": "trunkway",
+        "tline": "townline",
+        "tlwy": "tollway",
+        "tmwy": "tramway",
+        "townshiprd": "township road",
+        "tpk": "turnpike",
+        "tpke": "turnpike",
+        "tprd": "township road",
+        "trak": "track",
+        "trc": "trace",
+        "trce": "trace",
+        "trd": "township road",
+        "trfy": "trafficway",
+        "tri": "triangle",
+        "trk": "track",
+        "trktrl": "truck trail",
+        "trl": "trail",
+        "trlr": "trailer",
+        "trn": "turn",
+        "trnabt": "turnabout",
+        "trs": "trees",
+        "trt": "township route",
+        "trte": "township route",
+        "trwy": "throughway",
+        "tshph": "township highway",
+        "tshphgwy": "township highway",
+        "tshphi": "township highway",
+        "tshphw": "township highway",
+        "tshphway": "township highway",
+        "tshphwy": "township highway",
+        "tshprd": "township road",
+        "tshprt": "township route",
+        "tshprte": "township route",
+        "tsse": "terrace",
+        "tun": "tunnel",
+        "tunl": "tunnel",
+        "twph": "township highway",
+        "twphgwy": "township highway",
+        "twphi": "township highway",
+        "twphw": "township highway",
+        "twphway": "township highway",
+        "twphwy": "township highway",
+        "twprd": "township road",
+        "twprt": "township route",
+        "twprte": "township route",
+        "twr": "tower",
+        "twrs": "towers",
+        "twy": "tollway",
+        "un": "union",
+        "uns": "unions",
+        "upas": "underpass",
+        "upass": "underpass",
+        "ups": "underpass",
+        "ushwy": "us highway",
+        "usrte": "us route",
+        "va": "vale",
+        "vdct": "viaduct",
+        "via": "viaduct",
+        "viad": "viaduct",
+        "viadct": "viaduct",
+        "vis": "vista",
+        "vl": "vale",
+        "vla": "villa",
+        "vlas": "villas",
+        "vlge": "village",
+        "vlly": "valley",
+        "vllys": "valleys",
+        "vly": "valley",
+        "vlys": "valleys",
+        "vst": "vista",
+        "vsta": "vista",
+        "vw": "view",
+        "vws": "views",
+        "vy": "valley",
+        "whf": "wharf",
+        "whrf": "wharf",
+        "wk": "walk",
+        "wkwy": "walkway",
+        "wky": "walkway",
+        "wl": "well",
+        "wlk": "walk",
+        "wlkwy": "walkway",
+        "wls": "wells",
+        "wtrs": "waters",
+        "wy": "way",
+        "wyn": "wynd",
+        "wys": "ways",
+        "xing": "crossing",
+        "xrd": "crossroad",
+        "xrds": "crossroads",
+        "xroad": "crossroad",
+        "xway": "crossway",
+        "xwy": "crossway",
+        "yd": "yard",
+        "yrd": "yard"
+      }
+    },
+    "es": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "ac": "avenida calle",
+        "acces": "acceso",
+        "ak": "avenida carrera",
+        "alam": "alameda",
+        "alque": "alquería",
+        "andad": "andador",
+        "angta": "angosta",
+        "ap": "autopista",
+        "apdro": "apeadero",
+        "aut": "autopista",
+        "auto": "autopista",
+        "autop": "autopista",
+        "autov": "autovía",
+        "av": "avenida",
+        "avcalle": "avenida calle",
+        "avcl": "avenida calle",
+        "avcr": "avenida carrera",
+        "avcra": "avenida carrera",
+        "avd": "avenida",
+        "avda": "avenida",
+        "avdacr": "avenida carrera",
+        "avdacra": "avenida carrera",
+        "barda": "barriada",
+        "bda": "banda",
+        "bjada": "bajada",
+        "bl": "bulevar",
+        "blev": "bulevar",
+        "blv": "bulevar",
+        "blvd": "bulevar",
+        "boulevard": "bulevar",
+        "bqllo": "barranquillo",
+        "br": "bulevar",
+        "branc": "barranco",
+        "brzal": "brazal",
+        "bulev": "bulevar",
+        "bv": "bulevar",
+        "bvd": "bulevar",
+        "ca": "calle",
+        "call": "calle",
+        "callej": "callejón",
+        "callepriv": "calle privada",
+        "calz": "calzada",
+        "campg": "camping",
+        "cant": "cantón",
+        "cantr": "cantera",
+        "carr": "carrera",
+        "carra": "carrera",
+        "ccvcn": "circunvalación",
+        "cda": "cerrada",
+        "cer": "cerrada",
+        "ch": "camino hondo",
+        "cint": "cinturón",
+        "cirv": "circunvalar",
+        "cj": "callejón",
+        "cjla": "callejuela",
+        "cjon": "callejón",
+        "cl": "calle",
+        "cllja": "calleja",
+        "cllon": "callejón",
+        "cllpriv": "calle privada",
+        "cllzo": "callizo",
+        "clpriv": "calle privada",
+        "cm": "camino",
+        "cmno": "camino",
+        "cmo": "camino",
+        "cmt": "caminito",
+        "cn": "camino nuevo",
+        "cno": "camino",
+        "cpriv": "calle privada",
+        "cq": "circular",
+        "cra": "carrera",
+        "crrdo": "corredor",
+        "crril": "carril",
+        "crtil": "carretil",
+        "crv": "circunvalar",
+        "cstan": "costanilla",
+        "ct": "carretera",
+        "cto": "circuito",
+        "ctra": "carretera",
+        "ctrin": "carreterín",
+        "custa": "cuesta",
+        "czada": "calzada",
+        "dg": "diagonal",
+        "diag": "diagonal",
+        "disem": "diseminado",
+        "eslda": "espalda",
+        "estda": "estrada",
+        "expla": "explanada",
+        "ext": "extensión",
+        "extrm": "extramuros",
+        "gale": "galería",
+        "gta": "glorieta",
+        "gv": "gran vía",
+        "hda": "hacienda",
+        "kr": "carrera",
+        "kra": "carrera",
+        "ldera": "ladera",
+        "lderas": "laderas",
+        "llnra": "llanura",
+        "malec": "malecón",
+        "meull": "muelle",
+        "mrdor": "mirador",
+        "pant": "pantano",
+        "parq": "parque",
+        "parti": "particular",
+        "pas": "paseo",
+        "pbdo": "poblado",
+        "pbla": "puebla",
+        "pblo": "pueblo",
+        "peat": "peatonal",
+        "perif": "periferico",
+        "pgind": "polígono industrial",
+        "pgres": "polígono residencial",
+        "pi": "polígono industrial",
+        "pl": "plaza",
+        "plta": "plazoleta",
+        "plza": "plaza",
+        "plzla": "plazuela",
+        "plzta": "plazoleta",
+        "pnte": "puente",
+        "po": "paseo",
+        "poligind": "polígono industrial",
+        "poligres": "polígono residencial",
+        "polind": "polígono industrial",
+        "polres": "polígono residencial",
+        "pq": "parque",
+        "pqe": "parque",
+        "pque": "parque",
+        "pr": "polígono residencial",
+        "praje": "paraje",
+        "prol": "prolongación",
+        "ps": "paseo",
+        "psaje": "pasaje",
+        "pseo": "paseo",
+        "psj": "pasaje",
+        "psllo": "pasillo",
+        "psmar": "paseo maritimo",
+        "pso": "paseo",
+        "ptda": "partida",
+        "pz": "plaza",
+        "pza": "plaza",
+        "pzo": "pasadizo",
+        "pzta": "plazoleta",
+        "pº": "paseo",
+        "rampa": "rampla",
+        "rbla": "rambla",
+        "rcda": "rinconada",
+        "rcnda": "rinconada",
+        "rcon": "rincón",
+        "rda": "ronda",
+        "ret": "retorno",
+        "rin": "rincón",
+        "rncn": "rincón",
+        "rncon": "rincón",
+        "rpla": "rampla",
+        "rt": "retorno",
+        "rta": "ruta",
+        "rtda": "rotonda",
+        "sbida": "subida",
+        "sect": "sector",
+        "sedra": "sendera",
+        "sedro": "sendero",
+        "send": "sendero",
+        "tr": "transversal",
+        "trans": "tránsito",
+        "tras": "trasera",
+        "trva": "travesía",
+        "trval": "transversal",
+        "trvsal": "transversal",
+        "trvsia": "travesía",
+        "tv": "transversal",
+        "vcto": "viaducto",
+        "vd": "viaducto",
+        "ver": "vereda",
+        "vist": "vista",
+        "vreda": "vereda",
+        "vst": "vista",
+        "vsta": "vista"
+      }
+    },
+    "et": {
+      "position": "suffix",
+      "compound": false,
+      "expansions": {
+        "mnt": "maantee",
+        "pst": "puiestee",
+        "rdt": "raudtee",
+        "rdtj": "raudteejaam",
+        "tn": "tänav"
+      }
+    },
+    "eu": {
+      "position": "suffix",
+      "compound": false,
+      "expansions": {
+        "err": "errepidea",
+        "etorb": "etorbidea",
+        "pas": "pasealekua",
+        "pl": "plaza",
+        "zehb": "zeharbidea",
+        "zum": "zumardia"
+      }
+    },
+    "fi": {
+      "position": "suffix",
+      "compound": true,
+      "expansions": {
+        "al": "alue",
+        "auk": "aukio",
+        "kj": "kuja",
+        "kri": "kaari",
+        "pgr": "penger",
+        "pko": "puistikko",
+        "ps": "puisto",
+        "rn": "rinne",
+        "rt": "ranta",
+        "tr": "tori",
+        "tvl": "taival",
+        "vaeylae": "väylä",
+        "vla": "väylä",
+        "vlae": "väylä"
+      }
+    },
+    "fr": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "ach": "ancien chemin",
+        "all": "allée",
+        "alls": "allées",
+        "arc": "arcade",
+        "art": "ancienne route",
+        "arts": "anciennes routes",
+        "au": "quai",
+        "aut": "autoroute",
+        "av": "avenue",
+        "ave": "avenue",
+        "aven": "avenue",
+        "avens": "avenues",
+        "avenu": "avenue",
+        "avenus": "avenues",
+        "aves": "avenues",
+        "avn": "avenue",
+        "avns": "avenues",
+        "avnu": "avenue",
+        "avnue": "avenue",
+        "avnues": "avenues",
+        "avnus": "avenues",
+        "avs": "avenues",
+        "bch": "bas chemin",
+        "bcle": "boucle",
+        "bd": "boulevard",
+        "bde": "boulevard",
+        "ber": "berge",
+        "bers": "berges",
+        "bld": "boulevard",
+        "blv": "boulevard",
+        "blvd": "boulevard",
+        "blvde": "boulevard",
+        "blvrd": "boulevard",
+        "boul": "boulevard",
+        "boulavard": "boulevard",
+        "boulevarde": "boulevard",
+        "boulv": "boulevard",
+        "bre": "barriêre",
+        "bres": "barriêres",
+        "but": "butte",
+        "bvd": "boulevard",
+        "car": "carré",
+        "care": "carrière",
+        "cares": "carrières",
+        "carf": "carrefour",
+        "carr": "carré",
+        "carref": "carrefour",
+        "carru": "carreau",
+        "cau": "carreau",
+        "cav": "cavée",
+        "cercl": "cercle",
+        "cgne": "campagne",
+        "ch": "chemin",
+        "che": "chemin",
+        "chee": "chaussée",
+        "chees": "chaussées",
+        "chem": "cheminement",
+        "ches": "chemins",
+        "chev": "chemin vicinal",
+        "chl": "chalet",
+        "chs": "chaussée",
+        "chss": "chaussées",
+        "chsv": "chemins vicinaux",
+        "cht": "château",
+        "chv": "chemin vicinal",
+        "cloi": "cloître",
+        "cor": "corniche",
+        "cors": "corniches",
+        "crs": "cours",
+        "ctr": "contour",
+        "deg": "degré",
+        "degs": "degrés",
+        "dig": "digue",
+        "digs": "digues",
+        "dsg": "descente",
+        "dsgs": "descentes",
+        "ech": "échangeur",
+        "ecl": "écluse",
+        "ecls": "écluses",
+        "enc": "enclos",
+        "env": "enclave",
+        "esp": "esplanade",
+        "espa": "espace",
+        "esps": "esplanades",
+        "foss": "fosses",
+        "foyr": "foyer",
+        "gal": "galerie",
+        "gals": "galeries",
+        "garn": "garenne",
+        "gbd": "grand boulevard",
+        "gbde": "grand boulevard",
+        "gbld": "grand boulevard",
+        "gblvd": "grand boulevard",
+        "gblvrd": "grand boulevard",
+        "gboul": "grand boulevard",
+        "gbvd": "grand boulevard",
+        "gch": "grand chemin",
+        "gchemin": "grand chemin",
+        "gdbd": "grand boulevard",
+        "gdbde": "grand boulevard",
+        "gdbld": "grand boulevard",
+        "gdblvd": "grand boulevard",
+        "gdblvrd": "grand boulevard",
+        "gdboul": "grand boulevard",
+        "gdbvd": "grand boulevard",
+        "gdch": "grand chemin",
+        "gdchemin": "grand chemin",
+        "gden": "grand ensemble",
+        "gdens": "grand ensemble",
+        "gdr": "grand rue",
+        "gdrs": "grand rues",
+        "gdrue": "grand rue",
+        "gdrues": "grand rues",
+        "gdsen": "grands ensembles",
+        "gdsens": "grands ensembles",
+        "gen": "grand ensemble",
+        "gens": "grand ensemble",
+        "gr": "grand rue",
+        "grbd": "grand boulevard",
+        "grbde": "grand boulevard",
+        "grbld": "grand boulevard",
+        "grblvd": "grand boulevard",
+        "grblvrd": "grand boulevard",
+        "grboul": "grand boulevard",
+        "grbvd": "grand boulevard",
+        "grch": "grand chemin",
+        "grchemin": "grand chemin",
+        "grdbd": "grand boulevard",
+        "grdbde": "grand boulevard",
+        "grdbld": "grand boulevard",
+        "grdblvd": "grand boulevard",
+        "grdblvrd": "grand boulevard",
+        "grdboul": "grand boulevard",
+        "grdbvd": "grand boulevard",
+        "grdch": "grand chemin",
+        "grdchemin": "grand chemin",
+        "grdr": "grand rue",
+        "grdrs": "grand rues",
+        "grdrue": "grand rue",
+        "grdrues": "grand rues",
+        "grdsens": "grands ensembles",
+        "gren": "grand ensemble",
+        "grens": "grand ensemble",
+        "gri": "grille",
+        "grim": "grimpette",
+        "grr": "grand rue",
+        "grrs": "grand rues",
+        "grrue": "grand rue",
+        "grrues": "grand rues",
+        "grs": "grand rues",
+        "grsens": "grands ensembles",
+        "grue": "grand rue",
+        "grues": "grand rues",
+        "gsens": "grands ensembles",
+        "ham": "hameau",
+        "hch": "haut chemin",
+        "hchs": "hauts chemins",
+        "hschs": "hauts chemins",
+        "imp": "impasse",
+        "imps": "impasses",
+        "jte": "jetée",
+        "jtes": "jetées",
+        "leve": "levée",
+        "lve": "levée",
+        "met": "métro",
+        "mte": "montée",
+        "mtes": "montées",
+        "nte": "nouvelle route",
+        "pae": "petite avenue",
+        "pallee": "petite allée",
+        "pallees": "petite allées",
+        "pas": "passage",
+        "pass": "passe",
+        "pat": "patio",
+        "pave": "petite avenue",
+        "pavn": "petite avenue",
+        "pch": "petit chemin",
+        "pchemin": "petit chemin",
+        "petitesallees": "petite allées",
+        "pim": "petite impasse",
+        "pimpasse": "petite impasse",
+        "pl": "place",
+        "plag": "plage",
+        "plags": "plages",
+        "plat": "plateau",
+        "platx": "plateaux",
+        "plci": "placis",
+        "ple": "passerelle",
+        "ples": "passerelles",
+        "pln": "plaine",
+        "plt": "plateau",
+        "pltx": "plateaux",
+        "pn": "passage à niveau",
+        "pnte": "pointe",
+        "porq": "portique",
+        "porqs": "portiques",
+        "portq": "portique",
+        "portqs": "portiques",
+        "pour": "pourtour",
+        "prc": "parc",
+        "prcs": "parcs",
+        "prom": "promenade",
+        "proute": "petite route",
+        "prq": "presqu’île",
+        "prql": "presqu’île",
+        "prt": "petite route",
+        "prte": "petite route",
+        "prue": "petite rue",
+        "prv": "parvis",
+        "psg": "passage",
+        "pta": "petite allée",
+        "ptae": "petite avenue",
+        "ptallee": "petite allée",
+        "ptallees": "petite allées",
+        "ptas": "petite allées",
+        "ptave": "petite avenue",
+        "ptavn": "petite avenue",
+        "ptch": "petit chemin",
+        "ptchemin": "petit chemin",
+        "pte": "pointe",
+        "ptim": "petite impasse",
+        "ptimpasse": "petite impasse",
+        "ptr": "petite rue",
+        "ptroute": "petite route",
+        "ptrt": "petite route",
+        "ptrte": "petite route",
+        "ptrue": "petite rue",
+        "rac": "raccourci",
+        "racc": "raccourci",
+        "raid": "raidillon",
+        "rdpt": "rond point",
+        "rem": "rempart",
+        "remp": "rempart",
+        "res": "residence",
+        "ress": "residences",
+        "rle": "ruelle",
+        "rles": "ruelles",
+        "rmp": "rampe",
+        "rmpe": "rampe",
+        "rn": "route nationale",
+        "rnde": "ronde",
+        "rocd": "rocade",
+        "roqt": "roquet",
+        "rpe": "rampe",
+        "rpt": "rond point",
+        "rs": "rues",
+        "rt": "route",
+        "rtd": "rotonde",
+        "rtde": "rotonde",
+        "rte": "route",
+        "rtes": "routes",
+        "rtnd": "rotonde",
+        "rtnde": "rotonde",
+        "rts": "routes",
+        "sen": "sente",
+        "sens": "sentes",
+        "sent": "sentier",
+        "sents": "sentiers",
+        "sq": "square",
+        "terr": "terrain",
+        "tpl": "terre plein",
+        "tra": "traverse",
+        "trn": "terrain",
+        "trpl": "terre plein",
+        "trt": "terte",
+        "trts": "tertes",
+        "trvrs": "traverse",
+        "trvs": "traverse",
+        "tsse": "terrasse",
+        "tsses": "terrasses",
+        "vallee": "valée",
+        "vch": "vieux chemin",
+        "vche": "vieux chemin",
+        "vchemin": "vieux chemin",
+        "ven": "venelle",
+        "vens": "venelles",
+        "voi": "voie",
+        "vois": "voies",
+        "vroute": "vieille route",
+        "vrt": "vieille route",
+        "vrte": "vieille route",
+        "vte": "vieille route"
+      }
+    },
+    "gl": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "auto": "autopista",
+        "autop": "autopista",
+        "av": "avenida",
+        "avd": "avenida",
+        "avda": "avenida",
+        "pr": "praza",
+        "przla": "prazuela",
+        "pza": "praza",
+        "rbla": "rambla",
+        "rda": "ronda",
+        "rs": "rúas",
+        "rtda": "rotonda",
+        "ru": "rúa",
+        "sbida": "subida",
+        "trav": "travesía"
+      }
+    },
+    "hr": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "al": "aleja",
+        "av": "avenija",
+        "bul": "bulevar",
+        "ul": "ulica"
+      }
+    },
+    "hu": {
+      "position": "suffix",
+      "compound": false,
+      "expansions": {
+        "fout": "főközlekedési út",
+        "krnd": "körönd",
+        "krt": "körút",
+        "ltp": "lakótelep",
+        "rkp": "rakpart",
+        "rkpt": "rakpart",
+        "rpt": "rakpart",
+        "set": "sétány",
+        "sgrt": "sugárút",
+        "sgt": "sugárút",
+        "srt": "sugárút",
+        "stny": "sétány"
+      }
+    },
+    "id": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "gg": "gang",
+        "jl": "jalan",
+        "jln": "jalan",
+        "lrong": "lorong"
+      }
+    },
+    "is": {
+      "position": "suffix",
+      "compound": true,
+      "expansions": {
+        "baro": "barð",
+        "byggo": "byggð",
+        "geroi": "gerði",
+        "hlio": "hlíð",
+        "straeti": "stræti"
+      }
+    },
+    "it": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "accso": "accesso",
+        "alt": "alto",
+        "alz": "alzaia",
+        "and": "androna",
+        "ang": "angolo",
+        "arc": "arco",
+        "aut": "autostrada",
+        "autale": "audostradale",
+        "autda": "autostrada",
+        "autde": "autostrade",
+        "autsle": "audostradale",
+        "bdo": "baluardo",
+        "bga": "borgata",
+        "bgo": "borgo",
+        "bgt": "brigata",
+        "biv": "bivio",
+        "bna": "banchina",
+        "brlla": "bretella",
+        "brlle": "bretelle",
+        "cal": "calle",
+        "cas": "casale",
+        "cat": "cantone",
+        "cavalca": "cavalcavia",
+        "cda": "contrada",
+        "cile": "cortile",
+        "circonve": "circonvallazione",
+        "cle": "cortile",
+        "clt": "calata",
+        "cna": "cascina",
+        "cnl": "canale",
+        "cnt": "contrada",
+        "con": "contrà",
+        "contra": "contrada",
+        "cpl": "campiello",
+        "cpo": "campo",
+        "cra": "crocevia",
+        "crv": "circonvallazione",
+        "cso": "corso",
+        "cta": "costa",
+        "cte": "corte",
+        "ctile": "cortile",
+        "ctn": "cortina",
+        "cup": "cupa",
+        "cusa": "chiusa",
+        "dis": "discesa",
+        "fca": "forca",
+        "fdo": "fondo",
+        "fon": "fondamenta",
+        "for": "foro",
+        "forcla": "forcella",
+        "frata": "ferrata",
+        "fraz": "frazione",
+        "fraze": "frazione",
+        "frazi": "frazioni",
+        "frz": "frazione",
+        "fta": "fondamenta",
+        "gal": "galleria",
+        "galla": "galleria",
+        "galle": "gallerie",
+        "gna": "genna",
+        "gne": "genne",
+        "grd": "gradini",
+        "int": "interrato",
+        "lgd": "lungadige",
+        "lge": "logge",
+        "lgo": "largo",
+        "lgt": "larghetto",
+        "lgv": "lungotevere",
+        "llg": "lungolago",
+        "lno": "lungarno",
+        "loc": "località",
+        "locta": "località",
+        "lre": "lungomare",
+        "lug": "lungargine",
+        "lun": "lungo",
+        "mlo": "molo",
+        "mte": "monte",
+        "pas": "passaggio",
+        "ple": "piazzale",
+        "plg": "prolungamento",
+        "pre": "presso",
+        "pro": "portico",
+        "prt": "portici",
+        "pss": "passeggiata",
+        "pte": "ponte",
+        "ptl": "pontile",
+        "pza": "piazza",
+        "pzt": "piazzetta",
+        "pzza": "piazza",
+        "qua": "quartiere",
+        "reg": "regione",
+        "ri": "ripa",
+        "rii": "rio",
+        "rit": "rio terà",
+        "riv": "riviera",
+        "rpa": "rampa",
+        "rpe": "rampe",
+        "rtb": "rotabile",
+        "rtd": "rotonda",
+        "rva": "riva",
+        "sal": "salita",
+        "sc": "strada comunale",
+        "sca": "scalinata",
+        "scc": "sacca",
+        "sce": "scale",
+        "sci": "scali",
+        "scl": "scala",
+        "sda": "salizada",
+        "sdl": "stradale",
+        "sdr": "sdrucciolo",
+        "ses": "sestiere",
+        "snu": "strada nuova",
+        "sp": "strada provinciale",
+        "spa": "spalto",
+        "spd": "spadaria",
+        "spr": "strada privata",
+        "sprov": "strada provinciale",
+        "sprovinciale": "strada provinciale",
+        "sps": "sottopassaggio",
+        "sr": "strada regionale",
+        "sreginale": "strada regionale",
+        "ss": "strada statale",
+        "sstatale": "strada statale",
+        "sta": "stazione",
+        "staz": "stazione",
+        "stc": "strada comunale",
+        "std": "stradone",
+        "stl": "stradello",
+        "sto": "stretto",
+        "stp": "strada provinciale",
+        "str": "strada",
+        "stra": "strada",
+        "strprov": "strada provinciale",
+        "strprovinciale": "strada provinciale",
+        "strr": "strada regionale",
+        "strreg": "strada regionale",
+        "strreginale": "strada regionale",
+        "strs": "strada statale",
+        "strst": "strada statale",
+        "strstatale": "strada statale",
+        "strta": "stretta",
+        "strte": "strette",
+        "strti": "stretti",
+        "strto": "stretto",
+        "strvic": "strada vicinale",
+        "strvicinale": "strada vicinale",
+        "sts": "strada statale",
+        "stt": "stradetta",
+        "sup": "supportico",
+        "sv": "strada vicinale",
+        "svc": "strada vicinale",
+        "sve": "strada vecchia",
+        "svicinale": "strada vicinale",
+        "tnu": "traversa nuova",
+        "tpr": "traversa privata",
+        "tra": "traversa",
+        "trass": "traversa strada statale",
+        "tvc": "traversa vicinale",
+        "var": "varco",
+        "vc": "via comunale",
+        "vcl": "vicolo largo",
+        "vcm": "via comunale",
+        "vcn": "vicolo nuovo",
+        "vcp": "vicolo privato",
+        "vct": "vicoletto",
+        "vcv": "vicolo vecchio",
+        "vic": "vico",
+        "vil": "villaggio",
+        "vl": "viale",
+        "vla": "villa",
+        "vle": "viale",
+        "vlo": "vicolo",
+        "vlp": "viale privato",
+        "vnu": "via nuova",
+        "voc": "vocabolo",
+        "vp": "via provincale",
+        "vpr": "via privata",
+        "vprovinciale": "via provincale",
+        "vpv": "via provincale",
+        "vs": "via statale",
+        "vta": "volta",
+        "vvc": "via vicinale",
+        "vve": "via vecchia",
+        "vzo": "viuzzo",
+        "zi": "zona industriale",
+        "zin": "zona industriale"
+      }
+    },
+    "lt": {
+      "position": "suffix",
+      "compound": false,
+      "expansions": {
+        "al": "alėja",
+        "pl": "plentas",
+        "pr": "prospektas",
+        "skg": "skersgatvis"
+      }
+    },
+    "ms": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "awg": "awang",
+        "ckt": "changkat",
+        "crn": "cerunan",
+        "dlm": "dalaman",
+        "dtr": "dataran",
+        "dyg": "dayang",
+        "hj": "haji",
+        "hlm": "halaman",
+        "hlr": "hilir",
+        "jl": "jalan",
+        "jln": "jalan",
+        "kampong": "kampung",
+        "kg": "kampung",
+        "lbh": "lebuh",
+        "lbhraya": "lebuhraya",
+        "lbr": "lebuhraya",
+        "lgk": "langgak",
+        "lkk": "lengkok",
+        "lkr": "lingkaran",
+        "lmn": "laman",
+        "lraya": "lebuhraya",
+        "lrg": "lorong",
+        "ltg": "lintang",
+        "luh": "lebuh",
+        "mdn": "medan",
+        "pg": "pengiran",
+        "psn": "persiaran",
+        "psrn": "persiaran",
+        "sg": "sungai",
+        "slk": "solok",
+        "sngai": "sungai",
+        "spg": "simpang",
+        "spn": "simpangan",
+        "ssr": "sisiran",
+        "tkt": "tingkat",
+        "tmn": "taman",
+        "tpn": "tepian"
+      }
+    },
+    "nb": {
+      "position": "suffix",
+      "compound": true,
+      "expansions": {
+        "pl": "plassen"
+      }
+    },
+    "nl": {
+      "position": "suffix",
+      "compound": true,
+      "expansions": {
+        "dk": "dijk",
+        "dwstr": "dwarsstraat",
+        "dwwg": "dwarsweg",
+        "gr": "gracht",
+        "kd": "kade",
+        "ln": "laan",
+        "pk": "park",
+        "pln": "plein",
+        "plnts": "plantsoen",
+        "sngl": "singel",
+        "str": "straat",
+        "stwg": "steenweg",
+        "verl": "verlengde",
+        "vlt": "vliet",
+        "wg": "weg"
+      }
+    },
+    "pl": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "al": "aleja",
+        "bulw": "bulwar",
+        "os": "osiedle",
+        "pl": "plac",
+        "ul": "ulica",
+        "wyb": "wybrzeże"
+      }
+    },
+    "pt": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "al": "alameda",
+        "autoestr": "autoestrada",
+        "av": "avenida",
+        "ava": "avenida",
+        "avamarg": "avenida marginal",
+        "ave": "avenida",
+        "avemarg": "avenida marginal",
+        "avmarg": "avenida marginal",
+        "az": "azinhaga",
+        "bc": "beco",
+        "bco": "beco",
+        "bo": "bairro",
+        "br": "bairro",
+        "bro": "bairro",
+        "brº": "bairro",
+        "bº": "bairro",
+        "caclcadinha": "calçadinha",
+        "cam": "caminho",
+        "camno": "caminho",
+        "cc": "calçada",
+        "ccnh": "calçadinha",
+        "cm": "câmara municipal",
+        "dt": "direito",
+        "dto": "direito",
+        "em": "estrada municipal",
+        "en": "estrada nacional",
+        "er": "estrada regional",
+        "esq": "esquerdo",
+        "estr": "estrada",
+        "estrm": "estrada municipal",
+        "estrmarg": "estrada marginal",
+        "estrn": "estrada nacional",
+        "estrr": "estrada regional",
+        "fr": "frei",
+        "ft": "frente",
+        "ic": "itinerário complementar",
+        "ip": "itinerário principal",
+        "lug": "lugar",
+        "part": "particular",
+        "pc": "praça",
+        "pca": "praça",
+        "pct": "praceta",
+        "pcta": "praceta",
+        "pctª": "praceta",
+        "pda": "parada",
+        "pnto": "ponto",
+        "pr": "praça",
+        "proj": "projectada",
+        "prolng": "prolongamento",
+        "pto": "ponto",
+        "qta": "quinta",
+        "qu": "quinta",
+        "rdvia": "rodovia",
+        "ret": "retorno",
+        "rod": "rodovia",
+        "rot": "rotunda",
+        "rpart": "rua particular",
+        "rs": "ruas",
+        "rvia": "rodovia",
+        "transv": "transversal",
+        "trav": "travessa",
+        "trv": "travessa",
+        "tv": "travessa",
+        "urb": "urbanizacao",
+        "vd": "viaduto",
+        "vdto": "viaduto",
+        "ve": "viela",
+        "vl": "vila",
+        "zn": "zona"
+      }
+    },
+    "ro": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "al": "aleea",
+        "ale": "aleea",
+        "alea": "aleea",
+        "bd": "bulevardul",
+        "bdul": "bulevardul",
+        "blv": "bulevardul",
+        "blvd": "bulevardul",
+        "bul": "bulevardul",
+        "bulev": "bulevardul",
+        "bulevard": "bulevardul",
+        "bulevardu": "bulevardul",
+        "cal": "calea",
+        "cale": "calea",
+        "drum": "drumul",
+        "fdc": "fundacul",
+        "fnd": "fundătura",
+        "int": "intrarea",
+        "intr": "intrarea",
+        "pta": "piaţa",
+        "sdla": "stradela",
+        "sos": "șoseaua",
+        "sp": "splaiul",
+        "spl": "splaiul",
+        "st": "strada",
+        "str": "strada",
+        "strla": "stradela",
+        "varf": "vârful",
+        "vf": "vârful",
+        "virful": "vârful"
+      }
+    },
+    "ru": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "al": "alleya",
+        "bul": "bulvar",
+        "dor": "doroga",
+        "lin": "linya",
+        "nab": "naberezhnaya",
+        "per": "pereulok",
+        "pl": "ploshchad",
+        "pr": "prospekt",
+        "sh": "shosse",
+        "tup": "tupik",
+        "ul": "ulitsa",
+        "ulica": "ulitsa",
+        "ал": "аллея",
+        "бул": "бульвар",
+        "дор": "дорога",
+        "лин": "линия",
+        "наб": "набережная",
+        "пер": "переулок",
+        "пл": "площадь",
+        "просп": "проспект",
+        "туп": "тупик",
+        "ул": "улица"
+      }
+    },
+    "sk": {
+      "position": "suffix",
+      "compound": false,
+      "expansions": {
+        "chodnick": "chodnik",
+        "nabr": "nábrežie",
+        "nam": "námestie",
+        "ul": "ulica"
+      }
+    },
+    "sl": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "ul": "ulica"
+      }
+    },
+    "sr": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "bul": "bulevar",
+        "ul": "ulica",
+        "бул": "булевар",
+        "ул": "улица"
+      }
+    },
+    "sv": {
+      "position": "suffix",
+      "compound": true,
+      "expansions": {
+        "graend": "gränd",
+        "pl": "plats",
+        "st": "stig",
+        "vaeg": "väg",
+        "vaegen": "vägen"
+      }
+    },
+    "tr": {
+      "position": "suffix",
+      "compound": false,
+      "expansions": {
+        "bl": "bulvarı",
+        "blv": "bulvarı",
+        "bulvari": "bulvarı",
+        "sokagi": "sokağı",
+        "yol": "yolu"
+      }
+    },
+    "uk": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "al": "alleya",
+        "blvd": "boulevard",
+        "bul": "bulvar",
+        "dor": "doroha",
+        "nab": "naberezhna",
+        "pl": "ploshcha",
+        "pr": "prospekt",
+        "prkt": "prospekt",
+        "pro": "provulok",
+        "sh": "shose",
+        "tup": "tupyk",
+        "vul": "vulytsya",
+        "ал": "аллея",
+        "бул": "бульвар",
+        "вул": "вулиця",
+        "дор": "дорога",
+        "лін": "лінія",
+        "наб": "набережна",
+        "пл": "площа",
+        "пров": "провулок",
+        "просп": "проспект",
+        "туп": "тупик"
+      }
+    },
+    "vi": {
+      "position": "prefix",
+      "compound": false,
+      "expansions": {
+        "ct": "công trường",
+        "dailo": "đại lộ",
+        "dl": "đại lộ",
+        "duong": "đường",
+        "duonghem": "đường hẻm",
+        "duongnho": "đường nhỏ",
+        "duongpho": "đường phố",
+        "ql": "quốc lộ",
+        "qt": "quảng trường",
+        "tl": "tỉnh lộ",
+        "đl": "đại lộ"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+.git
+.github
+.idea
+.vscode
+target
+photon-data
+photon_data
+photon_data.staging
+photon_data.prev
+src/main/resources/*.mmdb
+*.log
+.DS_Store
+*.iml
+.env

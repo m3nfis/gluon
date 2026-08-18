@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Geocoder Dev Test</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #1a2332;
+      --border: #2d3a4d;
+      --text: #e7ecf3;
+      --muted: #8b9bb4;
+      --accent: #3d9cfd;
+      --ok: #3dd68c;
+      --err: #f07178;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace;
+      margin: 0;
+      padding: 1.5rem;
+      max-width: 980px;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    h1 { font-size: 1.25rem; margin: 0 0 0.35rem; }
+    h2 { font-size: 0.95rem; margin: 1.25rem 0 0.5rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+    p { color: var(--muted); margin: 0 0 1rem; font-size: 0.85rem; }
+    code { color: var(--accent); }
+    label { display: block; margin-top: 0.75rem; font-size: 0.75rem; color: var(--muted); }
+    input {
+      width: 100%;
+      margin-top: 0.25rem;
+      padding: 0.55rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--panel);
+      color: var(--text);
+      font: inherit;
+    }
+    input:focus { outline: 1px solid var(--accent); border-color: var(--accent); }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+    #config {
+      margin-top: 1rem;
+      padding: 0.75rem 0.85rem 0.9rem;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    #config h2 { margin: 0 0 0.35rem; }
+    #config .hint { margin: 0 0 0.75rem; font-size: 0.75rem; }
+    .config-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem 1.1rem;
+      align-items: end;
+    }
+    .config-grid .wide { grid-column: 1 / -1; }
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      min-height: 2.1rem;
+    }
+    .toggle-row input[type="checkbox"] {
+      width: 1.05rem;
+      height: 1.05rem;
+      margin: 0;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .toggle-row span { font-size: 0.8rem; color: var(--text); }
+    .slider-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .slider-head strong { color: var(--accent); font-weight: 600; }
+    input[type="range"] {
+      width: 100%;
+      margin-top: 0.35rem;
+      padding: 0;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    input[type="number"] { width: 100%; }
+    .omit { color: var(--muted); font-size: 0.7rem; }
+    #meta {
+      display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem;
+      margin: 0.9rem 0; padding: 0.65rem 0.75rem;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 6px;
+      font-size: 0.8rem;
+    }
+    #meta .ok { color: var(--ok); }
+    #meta .err { color: var(--err); }
+    #partial { list-style: none; padding: 0; margin: 0; }
+    #partial li {
+      padding: 0.55rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      margin-bottom: 0.4rem;
+      background: var(--panel);
+      display: flex; gap: 0.6rem; align-items: baseline;
+    }
+    #partial .flag { font-size: 1.15rem; line-height: 1; }
+    #partial .label { flex: 1; }
+    #partial .idx { color: var(--muted); font-size: 0.75rem; }
+    details {
+      margin-top: 0.5rem;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.5rem 0.65rem;
+    }
+    summary { cursor: pointer; color: var(--muted); font-size: 0.8rem; }
+    details.step { background: transparent; margin-top: 0.4rem; }
+    details.step > summary { color: var(--accent); }
+    details.step .hint { color: var(--muted); }
+    pre {
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-size: 0.72rem;
+      margin: 0.5rem 0 0;
+      color: var(--text);
+    }
+    @media (max-width: 640px) { .row, .config-grid { grid-template-columns: 1fr; } .config-grid .wide { grid-column: auto; } }
+  </style>
+</head>
+<body>
+  <h1>Address Suggest — Dev Test</h1>
+  <p>Hits <code>/api/v1/address-suggest</code>. Partial list + full JSON debug + latency. Flags from Photon <code>countrycode</code>.</p>
+
+  <div class="row">
+    <div>
+      <label for="ip">IP (bias)</label>
+      <input id="ip" value="82.76.12.34" />
+    </div>
+    <div>
+      <label for="q">Query (partial)</label>
+      <input id="q" placeholder="Start typing an address…" autofocus />
+    </div>
+  </div>
+
+  <div id="config">
+    <h2>Photon query</h2>
+    <p class="hint">Controls what this page sends on the Photon call. Service defaults: lat/lon on, limit 5, zoom 14, bias 0.2, bbox on. Bias 0 omits <code>location_bias_scale</code>.</p>
+    <div class="config-grid">
+      <label class="toggle-row">
+        <input type="checkbox" id="sendLatLon" checked />
+        <span>Send <code>lat</code> / <code>lon</code></span>
+      </label>
+      <label class="toggle-row">
+        <input type="checkbox" id="sendBbox" checked />
+        <span>Send <code>bbox</code></span>
+      </label>
+      <div>
+        <label for="limit">limit (0–100)</label>
+        <input id="limit" type="number" min="0" max="100" step="1" value="5" />
+      </div>
+      <div>
+        <div class="slider-head"><span>zoom</span><strong id="zoomVal">14</strong></div>
+        <input id="zoom" type="range" min="0" max="18" step="1" value="14" />
+      </div>
+      <div class="wide">
+        <div class="slider-head">
+          <span>location_bias_scale</span>
+          <strong id="biasVal">0.20</strong>
+        </div>
+        <input id="bias" type="range" min="0" max="1" step="0.05" value="0.2" />
+        <div id="biasHint" class="omit" hidden>0 — omitted from the request</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="meta">
+    <span id="timing">Latency: —</span>
+    <span id="ipMeta">IP meta: —</span>
+  </div>
+
+  <h2>Partial results</h2>
+  <ul id="partial"></ul>
+
+  <h2>Debug — per request: IP resolution → Photon request → response</h2>
+  <div id="debug"></div>
+
+  <script>
+    const qEl = document.getElementById('q');
+    const ipEl = document.getElementById('ip');
+    const sendLatLonEl = document.getElementById('sendLatLon');
+    const sendBboxEl = document.getElementById('sendBbox');
+    const limitEl = document.getElementById('limit');
+    const zoomEl = document.getElementById('zoom');
+    const zoomVal = document.getElementById('zoomVal');
+    const biasEl = document.getElementById('bias');
+    const biasVal = document.getElementById('biasVal');
+    const biasHint = document.getElementById('biasHint');
+    const partialEl = document.getElementById('partial');
+    const debugEl = document.getElementById('debug');
+    const timingEl = document.getElementById('timing');
+    const ipMetaEl = document.getElementById('ipMeta');
+    const latencies = [];
+    let timer;
+    let ipTimer;
+    let ipTouched = false;
+
+    /** ISO 3166-1 alpha-2 → regional-indicator emoji flag */
+    function flagEmoji(cc) {
+      if (!cc || cc.length !== 2) return '🏳️';
+      const code = cc.toUpperCase();
+      return String.fromCodePoint(
+        ...[...code].map((c) => 0x1F1E6 - 65 + c.charCodeAt(0))
+      );
+    }
+
+    /** Loopback and LAN addresses have no location, so keep the sample IP when testing locally. */
+    function isPublicIp(ip) {
+      if (!ip || ip === '::1') return false;
+      return !/^(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|169\.254\.|f[cd])/i.test(ip);
+    }
+
+    /** Fill in the caller's own IP so the page tests real resolution, not the sample. */
+    async function detectIp() {
+      try {
+        const res = await fetch('/api/v1/whoami');
+        const data = await res.json();
+        if (res.ok && isPublicIp(data.ip) && !ipTouched) {
+          ipEl.value = data.ip;
+        }
+      } catch { /* keep the sample IP */ }
+      refreshIpMeta();
+    }
+
+    async function refreshIpMeta() {
+      const ip = ipEl.value.trim();
+      if (!ip) return;
+      try {
+        const res = await fetch(`/api/v1/ip-lookup?ip=${encodeURIComponent(ip)}`);
+        const data = await res.json();
+        if (!res.ok) {
+          ipMetaEl.innerHTML = `<span class="err">IP meta: ${data.error || res.status}</span>`;
+          return;
+        }
+        const fl = flagEmoji(data.country);
+        ipMetaEl.textContent = `IP meta: ${fl} ${data.country || '?'} · ${data.lat?.toFixed?.(4)}, ${data.lon?.toFixed?.(4)} · ${data.asnOrg || '—'}`;
+      } catch (e) {
+        ipMetaEl.innerHTML = `<span class="err">IP meta: ${e.message}</span>`;
+      }
+    }
+
+    function syncSliders() {
+      zoomVal.textContent = zoomEl.value;
+      const bias = Number(biasEl.value);
+      biasVal.textContent = bias.toFixed(2);
+      biasHint.hidden = bias > 0;
+      const withBias = sendLatLonEl.checked;
+      zoomEl.disabled = !withBias;
+      biasEl.disabled = !withBias;
+    }
+
+    function photonQueryParams(q, ip) {
+      const params = new URLSearchParams({
+        q,
+        ip,
+        debug: 'true',
+        sendLatLon: String(sendLatLonEl.checked),
+        sendBbox: String(sendBboxEl.checked),
+        limit: String(Math.max(0, Math.min(100, Number(limitEl.value) || 0))),
+        zoom: zoomEl.value,
+        locationBiasScale: biasEl.value,
+      });
+      return params;
+    }
+
+    async function runSearch() {
+      const q = qEl.value.trim();
+      const ip = ipEl.value.trim();
+      if (!q || !ip) return;
+
+      const t0 = performance.now();
+      let res;
+      try {
+        res = await fetch(`/api/v1/address-suggest?${photonQueryParams(q, ip)}`);
+      } catch (e) {
+        timingEl.innerHTML = `<span class="err">Latency: network error — ${e.message}</span>`;
+        return;
+      }
+      const ms = Math.round(performance.now() - t0);
+      latencies.push(ms);
+      const n = Math.min(latencies.length, 10);
+      const avg = Math.round(latencies.slice(-10).reduce((a, b) => a + b, 0) / n);
+      const cls = res.ok ? 'ok' : 'err';
+      timingEl.innerHTML = `<span class="${cls}">Latency: ${ms} ms (last) · avg(${n}): ${avg} ms · HTTP ${res.status}</span>`;
+
+      const body = await res.text();
+      let payload;
+      try { payload = JSON.parse(body); } catch { payload = null; }
+      const geo = payload?.photonResponse || payload;
+
+      partialEl.innerHTML = '';
+      const features = geo?.features || [];
+      if (!features.length) {
+        const li = document.createElement('li');
+        li.innerHTML = '<span class="label" style="color:var(--muted)">No features</span>';
+        partialEl.appendChild(li);
+      }
+      features.forEach((f, i) => {
+        const p = f.properties || {};
+        const cc = p.countrycode || '';
+        const li = document.createElement('li');
+        li.innerHTML =
+          `<span class="flag">${flagEmoji(cc)}</span>` +
+          `<span class="label">${escapeHtml(addressLine(p))} — ${escapeHtml(p.city || p.county || '')} ${escapeHtml(p.country || '')} <span class="idx">(${escapeHtml(cc)})</span></span>` +
+          `<span class="idx">#${i + 1}</span>`;
+        partialEl.appendChild(li);
+      });
+
+      const details = document.createElement('details');
+      details.open = true;
+      const summary = document.createElement('summary');
+      summary.textContent = `${new Date().toISOString()} · q="${q}" · ${ms} ms · ${res.status}`;
+      details.appendChild(summary);
+
+      if (payload?.step1_ipResolution || payload?.step2_photonRequest) {
+        const s1 = payload.step1_ipResolution;
+        const s2 = payload.step2_photonRequest;
+        const ctx = s1?.searchContext;
+        const scope = ctx
+          ? ` · ${ctx.cityName ?? '?'}, ${ctx.countryIso ?? '?'} ±${ctx.accuracyRadiusKm ?? '?'} km`
+          : '';
+        details.appendChild(step(
+          `Step 1 — IP resolver · ${s1?.input} → ${s1?.biasLat}, ${s1?.biasLon}${scope} · ${s1?.elapsedMs} ms`,
+          s1
+        ));
+        const filters = [
+          s2?.queryExpansion ? `expanded ${s2.queryExpansion}` : null,
+          s2?.params?.layer ? `layer=${[s2.params.layer].flat().join('+')}` : null,
+          s2?.params?.countrycode ? `country=${s2.params.countrycode}` : null,
+          s2?.params?.bbox ? 'bbox' : null,
+        ].filter(Boolean).join(' · ');
+        details.appendChild(step(
+          `Step 2 — Fed to Photon · ${s2?.strategy} · ${filters} · HTTP ${s2?.httpStatus} · ${s2?.elapsedMs} ms`,
+          s2
+        ));
+        details.appendChild(step(
+          `Step 3 — Photon response · ${features.length} features`,
+          geo
+        ));
+      } else {
+        details.appendChild(step('Response', payload ?? body));
+      }
+
+      debugEl.prepend(details);
+    }
+
+    /** House results carry no name of their own, only a street and a number. */
+    function addressLine(p) {
+      const street = [p.street, p.housenumber].filter(Boolean).join(' ');
+      if (p.name && street && p.housenumber) return `${p.name} (${street})`;
+      return p.name || street || '';
+    }
+
+    /** Collapsible block holding one pretty-printed JSON stage of the request. */
+    function step(title, data) {
+      const el = document.createElement('details');
+      el.className = 'step';
+      const summary = document.createElement('summary');
+      summary.textContent = title;
+      const pre = document.createElement('pre');
+      pre.textContent = typeof data === 'string' ? data : JSON.stringify(data, null, 2);
+      el.append(summary, pre);
+      return el;
+    }
+
+    function escapeHtml(s) {
+      return String(s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    qEl.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(runSearch, 250);
+    });
+    ipEl.addEventListener('input', () => {
+      ipTouched = true;
+      clearTimeout(ipTimer);
+      ipTimer = setTimeout(refreshIpMeta, 300);
+    });
+
+    const configEl = document.getElementById('config');
+    function scheduleSearch(delayMs) {
+      syncSliders();
+      clearTimeout(timer);
+      timer = setTimeout(runSearch, delayMs);
+    }
+    configEl.addEventListener('change', () => scheduleSearch(0));
+    configEl.addEventListener('input', (e) => {
+      const type = e.target && e.target.type;
+      if (type === 'range' || type === 'number') {
+        scheduleSearch(80);
+      } else if (type === 'checkbox') {
+        scheduleSearch(0);
+      }
+    });
+    syncSliders();
+    detectIp();
+  </script>
+</body>
+</html>

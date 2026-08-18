@@ -1,0 +1,27 @@
+# Fast deploy after ./scripts/update-geodata.sh has filled ./photon-data on the host.
+# This file does not download the ~62 GB planet dump.
+services:
+  photon:
+    build:
+      context: .
+      dockerfile: Dockerfile.photon
+    ports:
+      - "2322:2322"
+    volumes:
+      - ./photon-data:/data
+    environment:
+      JAVA_TOOL_OPTIONS: ${PHOTON_JAVA_OPTS:--Xmx8g}
+    restart: unless-stopped
+
+  geolocation-service:
+    build: .
+    image: ${GEOLOCATION_IMAGE:-gluon:local}
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_PROFILES_ACTIVE: staging
+      PHOTON_BASE_URL: http://photon:2322
+    depends_on:
+      photon:
+        condition: service_healthy
+    restart: unless-stopped

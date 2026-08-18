@@ -1,0 +1,32 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: geolocation-service
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+
+geocoder:
+  # Rewrite "bd eroilor" into "bulevardul eroilor" before searching, using the language of
+  # the country the IP resolved to. Table: src/main/resources/street-abbreviations.json
+  expand-street-types: ${GEOCODER_EXPAND_STREET_TYPES:true}
+
+photon:
+  base-url: ${PHOTON_BASE_URL:http://localhost:2322}
+  limit: ${PHOTON_LIMIT:5}
+  # Photon's own defaults (zoom 12 / scale 0.4) let a prominent far-away place outrank a
+  # nearby street. Tighter focus + less prominence keeps IP-local streets on top.
+  zoom: ${PHOTON_ZOOM:14}
+  location-bias-scale: ${PHOTON_LOCATION_BIAS_SCALE:0.2}
+  # Address-form scope: streets only, plus houses once the query contains a number.
+  layers: ${PHOTON_LAYERS:street}
+  house-layer-when-numeric: ${PHOTON_HOUSE_LAYER_WHEN_NUMERIC:true}
+  country-filter: ${PHOTON_COUNTRY_FILTER:true}
+  # Only an empty bounded result is worth a second, unbounded round trip.
+  relax-threshold: ${PHOTON_RELAX_THRESHOLD:1}
+  bbox:
+    enabled: ${PHOTON_BBOX_ENABLED:true}
+    multiplier: ${PHOTON_BBOX_MULTIPLIER:3.0}
+    min-km: ${PHOTON_BBOX_MIN_KM:25.0}
+    max-km: ${PHOTON_BBOX_MAX_KM:200.0}

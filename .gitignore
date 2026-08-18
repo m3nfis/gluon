@@ -1,0 +1,30 @@
+# Build
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+.DS_Store
+
+# GeoLite2 databases (download via scripts/update-geolite-db.sh)
+src/main/resources/*.mmdb
+
+# Local Photon planet DB, dump cache, and JAR (~150 GB)
+photon-data/
+photon_data/
+photon_data.staging/
+photon_data.prev/
+
+# Local compose overrides
+docker-compose.override.yml
+
+# Env / local
+.env
+*.log
